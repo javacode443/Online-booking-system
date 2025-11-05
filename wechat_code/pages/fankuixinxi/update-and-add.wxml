@@ -1,0 +1,79 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">反馈标题</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fankuibiaoti==true}}"  placeholder="反馈标题" model:value="{{fankuibiaoti}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">反馈内容</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fankuineirong==true}}"  placeholder="反馈内容" model:value="{{fankuineirong}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">反馈时间</view>
+        <view class="down-item-picker"  bindtap="onfankuishijianTap">
+            <view class="down-item-picker-text">         {{fankuishijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfankuishijian}}" bind:dateHandler="fankuishijianTap"></com-date>
+
+<com-edit></com-edit>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

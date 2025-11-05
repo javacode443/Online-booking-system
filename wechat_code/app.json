@@ -1,0 +1,113 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/forget/forget",
+  "pages/yonghu/register",
+
+    "pages/pay-confirm/pay-confirm",
+    "pages/user-info/user-info",
+    "pages/reply/reply",
+    "component/dateTimePicker/dateTime",
+    "component/com-date/com-date",
+    "component/com-editor/com-editor",
+    "component/comment-item/comment-item",
+    "component/com-popup/com-popup",
+    "component/com-video/com-video",
+    "component/com-manySel/com-manySel",
+    "component/tree-menu/tree-menu",
+    "pages/shop-orders/logistics",
+  "pages/news/detail",
+  "pages/news/list",
+   "pages/yonghu/detail",
+    "pages/yonghu/update-and-add",
+    "pages/yonghu/list",
+   "pages/dongtaixinxi/detail",
+    "pages/dongtaixinxi/update-and-add",
+    "pages/dongtaixinxi/list",
+  "pages/storeup/list",
+   "pages/fankuixinxi/detail",
+    "pages/fankuixinxi/update-and-add",
+    "pages/fankuixinxi/list",
+   "pages/yuepaixinxi/detail",
+    "pages/yuepaixinxi/update-and-add",
+    "pages/yuepaixinxi/list",
+   "pages/dingdanxinxi/detail",
+    "pages/dingdanxinxi/update-and-add",
+    "pages/dingdanxinxi/list",
+   "pages/dingdanwancheng/detail",
+    "pages/dingdanwancheng/update-and-add",
+    "pages/dingdanwancheng/list",
+   "pages/dingdanpingjia/detail",
+    "pages/dingdanpingjia/update-and-add",
+    "pages/dingdanpingjia/list",
+   "pages/dingdanquxiao/detail",
+    "pages/dingdanquxiao/update-and-add",
+    "pages/dingdanquxiao/list",
+  "pages/chat/list",
+   "pages/discussdongtaixinxi/detail",
+    "pages/discussdongtaixinxi/update-and-add",
+    "pages/discussdongtaixinxi/list",
+    "pages/addcomment/addcomment",
+    "pages/center/center"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    }
+  },
+  "requiredPrivateInfos": [ "getLocation" ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle": "black"
+  },
+
+  "tabBar": {
+    "selectedColor": "#33a3dc",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "/static/index.png",
+        "selectedIconPath": "/static/index1.png",
+        "text": "首页"
+      },
+
+
+
+  {
+  "pagePath": "pages/dongtaixinxi/list",
+    "iconPath": "/static/tabs/1/icon1.png",
+    "selectedIconPath": "/static/tabs/1/icon1_act.png",
+      "text": "动态信息"
+  },
+
+
+
+  {
+  "pagePath": "pages/yuepaixinxi/list",
+    "iconPath": "/static/tabs/1/icon2.png",
+    "selectedIconPath": "/static/tabs/1/icon2_act.png",
+      "text": "约拍信息"
+  },
+
+
+
+
+
+
+
+
+
+      {
+        "pagePath": "pages/center/center",
+        "iconPath": "static/tabs/1/mine.png",
+        "selectedIconPath": "static/tabs/1/mine1.png",
+        "text": "我的"
+      }
+
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

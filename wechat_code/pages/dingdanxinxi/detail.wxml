@@ -1,0 +1,153 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#ffffff'   indicator-active-color="#ff746d"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"   wx:key="{{index}}">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+
+
+
+
+
+
+<view class="detail-box">
+
+
+    <!-- ${column.loginUser}, dingdanbianhao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">订单编号：</view>
+<view class="detail-item-text">{{detailList.dingdanbianhao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">拍摄主题：</view>
+<view class="detail-item-text">{{detailList.paishezhuti}}</view>
+</view>
+    <!-- ${column.loginUser}, yingyeshijian,日-->
+<view class="detail-item-box" >
+<view class="detail-item-label">营业时间：</view>
+<view class="detail-item-text">{{detailList.yingyeshijian}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, paishedidian,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">拍摄地点：</view>
+<view class="detail-item-text">{{detailList.paishedidian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">摄影师姓名：</view>
+<view class="detail-item-text">{{detailList.sheyingshixingming}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">交付时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+<view class="detail-detail-img-box">
+<view class="detail-item-label">图片：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.tupian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+    <!-- ${column.loginUser}, yonghuzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+    <!-- ${column.loginUser}, dingdanzhuangtai,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">订单状态：</view>
+<view class="detail-item-text">{{detailList.dingdanzhuangtai}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">下单时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, zhuangtai,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">状态：</view>
+<view class="detail-item-text">{{detailList.zhuangtai}}</view>
+</view>
+
+
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">服务内容</view>
+<view class="detail-item-text">{{detailList.fuwuneirong}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{dingdanwanchengShow}}"
+     data-info="dingdanwancheng,'','dingdanzhuangtai','已完成',dingdanzhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+完成
+</button>
+    <button  class="common-btn"  wx:if="{{!dingdanwanchengShow}}"
+             data-info="dingdanwancheng,'','dingdanzhuangtai','已完成',dingdanzhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+        完成
+    </button>
+<button  class="common-btn"  wx:if="{{dingdanquxiaoShow}}"
+     data-info="dingdanquxiao,'','zhuangtai','已取消订单',zhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+取消订单
+</button>
+    <button  class="common-btn"  wx:if="{{!dingdanquxiaoShow}}"
+             data-info="dingdanquxiao,'','zhuangtai','已取消订单',zhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+        取消订单
+    </button>
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='支付'}}">支付</button>
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='未支付'}}">支付</button>
+<button class="pay"  wx:if="{{detailList.ispay=='已支付'}}">已支付</button>
+
+
+
+
+    
+
+
+</view>
+
+</view>
+</view>

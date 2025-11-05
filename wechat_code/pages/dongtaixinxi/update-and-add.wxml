@@ -1,0 +1,88 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+
+    <view class="item-box">
+        <view class="item-label">标题</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.biaoti==true}}"  placeholder="标题" model:value="{{biaoti}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+    <view class="item-box">
+        <view class="item-label">内容</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.neirong==true}}"  placeholder="内容" model:value="{{neirong}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">发布日期</view>
+        <view class="down-item-picker"  bindtap="onfaburiqiTap">
+            <view class="down-item-picker-text">         {{faburiqi}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfaburiqi}}" bind:dateHandler="faburiqiTap"></com-date>
+
+<view class="item-box"  >
+    <view class="item-label">简介</view>
+
+    <textarea model:value="{{jianjie}}" placeholder="简介"     data-info="{{jianjie}}" maxlength="300" id="jianjie"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
